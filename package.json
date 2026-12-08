@@ -1,0 +1,25 @@
+{
+  "name": "image-pdf-tools",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "브라우저에서 바로 쓰는 이미지 모자이크·압축·포맷 변환·PDF 합치기 도구",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
