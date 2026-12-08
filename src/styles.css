@@ -152,6 +152,10 @@ body {
   font-size: 15px;
 }
 
+.tab-label-short {
+  display: none;
+}
+
 /* ── panel ────────────────────────────── */
 .panel {
   background: var(--card);
@@ -861,6 +865,18 @@ input[type='range']::-moz-range-thumb {
 
   .tab-icon {
     display: none;
+  }
+
+  .tab-label-full {
+    display: none;
+  }
+
+  .tab-label-short {
+    display: inline;
+  }
+
+  .tab {
+    flex: 1 1 0;
   }
 
   .toolbar {

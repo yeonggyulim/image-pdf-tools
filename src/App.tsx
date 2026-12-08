@@ -6,11 +6,11 @@ import PdfTab from './tabs/PdfTab'
 
 type TabId = 'mosaic' | 'compress' | 'convert' | 'pdf'
 
-const TABS: Array<{ id: TabId; icon: string; label: string }> = [
-  { id: 'mosaic', icon: '🖌️', label: '사진 모자이크' },
-  { id: 'compress', icon: '🗜️', label: '용량 줄이기' },
-  { id: 'convert', icon: '🔄', label: '포맷 변환' },
-  { id: 'pdf', icon: '📄', label: 'PDF 합치기' },
+const TABS: Array<{ id: TabId; icon: string; label: string; short: string }> = [
+  { id: 'mosaic', icon: '🖌️', label: '사진 모자이크', short: '모자이크' },
+  { id: 'compress', icon: '🗜️', label: '용량 줄이기', short: '압축' },
+  { id: 'convert', icon: '🔄', label: '포맷 변환', short: '변환' },
+  { id: 'pdf', icon: '📄', label: 'PDF 합치기', short: 'PDF' },
 ]
 
 const FAQ = [
@@ -76,7 +76,8 @@ export default function App() {
             <span className="tab-icon" aria-hidden="true">
               {tab.icon}
             </span>
-            <span>{tab.label}</span>
+            <span className="tab-label-full">{tab.label}</span>
+            <span className="tab-label-short" aria-hidden="true">{tab.short}</span>
           </button>
         ))}
       </nav>
