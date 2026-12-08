@@ -95,7 +95,7 @@ export default function MosaicTab() {
     const w = orig.width
     const h = orig.height
     if (!w || !h) return
-    const block = Math.max(4, Math.round((w / 200) * (strengthRef.current / 20)))
+    const block = Math.max(4, Math.round(w * (strengthRef.current / 100) * 0.05))
 
     // 모자이크: 또렷한 픽셀 블록
     small.width = Math.max(1, Math.ceil(w / block))
